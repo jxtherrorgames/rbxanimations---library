@@ -2,4 +2,4 @@
 zzzzz
 
 
-check https://github.com/jxtherrorgames/roblox-character-animation-and-yes/settings/pages
+check https://jxtherrorgames.github.io/roblox-character-animation-and-yes/
